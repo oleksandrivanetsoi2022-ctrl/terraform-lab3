@@ -1,0 +1,10 @@
+# Local .terraform directories and cache
+.terraform/
+.terraform.*
+# Local state files (if generated accidentally)
+*.tfstate
+*.tfstate.*
+crash.log
+# Variables files containing sensitive data
+*.tfvars
+.env
